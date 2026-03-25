@@ -37,4 +37,4 @@ docs
 
 ※ 표시는 해당 폴더에 서브 CLAUDE.md가 있음을 의미합니다.
 
-51 directories, 275 files
+51 directories, 278 files

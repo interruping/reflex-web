@@ -83,7 +83,7 @@ UI 컴포넌트 라이브러리 (forms, layout, overlay, typography 등) 관련 
 ├── other/
 │   ├── clipboard.md       # 복사/붙여넣기 이벤트를 처리하는 클립보드 컴포넌트
 │   ├── html_embed.md      # 원시 HTML 코드를 렌더링하는 rx.html 컴포넌트
-│   ├── html.md            # 표준 HTML 요소(rx.el.*)를 직접 사용하는 방법
+│   ├── html.md            # 표준 HTML 요소(rx.el.div, rx.el.span 등 소문자)를 직접 사용하는 방법
 │   ├── memo.md            # 불필요한 재렌더링을 방지하는 메모이제이션 데코레이터
 │   ├── script.md          # 인라인 또는 외부 JavaScript를 포함하는 컴포넌트
 │   ├── skeleton.md        # 콘텐츠 로딩 중 플레이스홀더를 표시하는 컴포넌트
